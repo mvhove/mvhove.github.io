@@ -108,7 +108,7 @@ a[href]:hover {
 
 .license {
   margin-top: auto;
-  padding: 1rem 0 0.5rem;
+  padding: 1rem 3rem 0.5rem;
   font-family: 'Fira Sans', sans-serif;
   font-weight: 300;
   font-size: 0.875rem;
@@ -150,6 +150,17 @@ a[href]:hover {
 
 .genbod h2 {
   text-align: center;
+  font-weight: 400;
+  font-size: 1.5rem;
+  margin: 2.5rem 0 0;
+}
+
+.genbod h3 {
+  text-align: center;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 1em;
+  margin: 1.75em 0 0.5em;
 }
 
 .pindent {
@@ -157,6 +168,13 @@ a[href]:hover {
   font-weight: 300;
   text-indent: 45px;
   margin: 0;
+}
+
+/* no indent on the first paragraph of a page or after a heading */
+main > .gendiv:first-child > .pindent:first-child,
+header + .gendiv > .pindent:first-child,
+h3 + .pindent {
+  text-indent: 0;
 }
 
 .pnoindent {
@@ -173,18 +191,36 @@ a[href]:hover {
 .backdiv {
   font-family: 'Fira Sans', sans-serif;
   font-weight: 300;
-  margin: 1rem;
+  margin: 1rem auto;
+  padding: 0 3rem;
+}
+
+/* back link and footer share the text column */
+.backdiv,
+.license {
+  width: 100%;
+  max-width: 44rem;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
 }
 
 .socialdiv {
   text-align: center;
-  justify-content: center;
-  display: flex;
+  font-weight: 300;
+}
+
+.sep {
+  margin: 0 0.4em;
 }
 
 /* long-form pages: serif body, sans back link and footer */
 .article {
   font-family: 'IBM Plex Serif', serif;
+}
+
+.article main {
+  font-size: 1.125rem;
 }
 
 .article .pindent,
@@ -193,9 +229,53 @@ a[href]:hover {
   font-weight: 400;
 }
 
+.article figure {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
 .article img {
+  display: block;
   max-width: 100%;
   height: auto;
+  margin: 0 auto;
+}
+
+figcaption {
+  font-family: 'Fira Sans', sans-serif;
+  font-weight: 300;
+  font-size: 0.875rem;
+  color: #555;
+  margin-top: 0.5rem;
+}
+
+.chart {
+  display: block;
+  width: 100%;
+  max-width: 30rem;
+  height: auto;
+  margin: 0 auto;
+  font-family: 'Fira Sans', sans-serif;
+}
+
+.chart path {
+  fill: #0645ad;
+}
+
+.chart line {
+  stroke: #999;
+  stroke-width: 1;
+}
+
+.chart text {
+  text-anchor: middle;
+  fill: #222;
+  font-size: 14px;
+}
+
+.chart .chart-note {
+  fill: #555;
+  font-size: 12px;
 }
 
 code, kbd, samp, pre {
@@ -207,6 +287,16 @@ code {
   background-color: #e4e4e4;
   padding: 0.1em 0.3em;
   border-radius: 3px;
+}
+
+/* fingerprint breaks only between its two halves */
+.fingerprint span {
+  white-space: nowrap;
+}
+
+.fingerprint {
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 .dateline {
@@ -225,5 +315,62 @@ code {
 
   .pindent {
     text-indent: 1.5rem;
+  }
+
+  .backdiv,
+  .license {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+}
+
+/* dark mode follows the system setting; links use the accent gold */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+
+  .homebod,
+  .genbod {
+    background-color: #1f1f1f;
+    color: #e6e6e6;
+  }
+
+  a, a:link, a:visited {
+    color: #fbb86c;
+  }
+
+  a[href]:hover {
+    color: #fbb86c;
+    text-decoration: underline;
+  }
+
+  .homeslash {
+    color: #e6e6e6;
+  }
+
+  .dateline,
+  figcaption {
+    color: #a6a6a6;
+  }
+
+  code {
+    background-color: #333;
+  }
+
+  .chart path {
+    fill: #fbb86c;
+  }
+
+  .chart line {
+    stroke: #666;
+  }
+
+  .chart text {
+    fill: #e6e6e6;
+  }
+
+  .chart .chart-note {
+    fill: #a6a6a6;
   }
 }
