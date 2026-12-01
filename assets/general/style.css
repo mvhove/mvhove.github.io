@@ -185,10 +185,6 @@ a, a:link, a:visited {
   cursor: pointer;
 }
 
-.theme-toggle:hover {
-  color: #fbb86c;
-}
-
 .theme-toggle::before {
   content: "\263E\FE0E";
 }
