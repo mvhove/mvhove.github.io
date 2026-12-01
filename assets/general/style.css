@@ -387,6 +387,30 @@ code {
   margin-top: -0.5rem;
 }
 
+/* press list */
+.press-entry {
+  margin: 1.5rem 0;
+}
+
+.press-entry p {
+  margin: 0;
+  line-height: 1.5em;
+}
+
+.press-date {
+  font-weight: 300;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.press-head {
+  font-weight: 400;
+}
+
+.press-desc {
+  font-weight: 300;
+}
+
 @media (max-width: 600px) {
   .gendiv {
     margin: 1rem 0.5rem 2rem;
