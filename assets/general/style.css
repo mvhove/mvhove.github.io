@@ -1,10 +1,50 @@
+/* palette; dark follows the system unless the footer toggle overrides it */
+:root {
+  color-scheme: light;
+  --bg: #F5F5F5;
+  --fg: #000;
+  --link: #0645ad;
+  --hover-deco: none;
+  --muted: #555;
+  --code-bg: #e4e4e4;
+  --chart-line: #999;
+  --chart-text: #222;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #1f1f1f;
+    --fg: #e6e6e6;
+    --link: #fbb86c;
+    --hover-deco: underline;
+    --muted: #a6a6a6;
+    --code-bg: #333;
+    --chart-line: #666;
+    --chart-text: #e6e6e6;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1f1f1f;
+  --fg: #e6e6e6;
+  --link: #fbb86c;
+  --hover-deco: underline;
+  --muted: #a6a6a6;
+  --code-bg: #333;
+  --chart-line: #666;
+  --chart-text: #e6e6e6;
+}
+
 a, a:link, a:visited {
-	color: #0645ad;
+	color: var(--link);
 	text-decoration: none;
 }
 
 a[href]:hover {
 	color: #fbb86c;
+	text-decoration: var(--hover-deco);
 }
 
 
@@ -100,7 +140,8 @@ a[href]:hover {
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  background-color: #F5F5F5;
+  background-color: var(--bg);
+  color: var(--fg);
 }
 
 .homespan {
@@ -128,6 +169,40 @@ a[href]:hover {
   font-family: 'IBM Plex Serif', serif;
   font-weight: 300;
   font-size: 0.875rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0 1rem;
+}
+
+.theme-toggle {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1;
+  color: var(--link);
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  color: #fbb86c;
+}
+
+.theme-toggle::before {
+  content: "\263E\FE0E";
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-toggle::before {
+    content: "\2600\FE0E";
+  }
+}
+
+:root[data-theme="dark"] .theme-toggle::before {
+  content: "\2600\FE0E";
 }
 
 .homediv {
@@ -143,7 +218,7 @@ a[href]:hover {
 }
 
 .homeslash {
-  color: black;
+  color: var(--fg);
   font-size: 1.25rem;
   font-weight: 400;
   margin: 5px;
@@ -152,7 +227,8 @@ a[href]:hover {
 .genbod {
   font-family: 'IBM Plex Serif', serif;
   margin: 0;
-  background-color: #F5F5F5;
+  background-color: var(--bg);
+  color: var(--fg);
 }
 
 .gendiv {
@@ -254,7 +330,7 @@ figcaption {
   font-family: 'IBM Plex Serif', serif;
   font-weight: 300;
   font-size: 0.875rem;
-  color: #555;
+  color: var(--muted);
   margin-top: 0.5rem;
 }
 
@@ -268,22 +344,22 @@ figcaption {
 }
 
 .chart path {
-  fill: #0645ad;
+  fill: var(--link);
 }
 
 .chart line {
-  stroke: #999;
+  stroke: var(--chart-line);
   stroke-width: 1;
 }
 
 .chart text {
   text-anchor: middle;
-  fill: #222;
+  fill: var(--chart-text);
   font-size: 14px;
 }
 
 .chart .chart-note {
-  fill: #555;
+  fill: var(--muted);
   font-size: 12px;
 }
 
@@ -293,7 +369,7 @@ code, kbd, samp, pre {
 }
 
 code {
-  background-color: #e4e4e4;
+  background-color: var(--code-bg);
   padding: 0.1em 0.3em;
   border-radius: 3px;
 }
@@ -313,7 +389,7 @@ code {
   font-family: 'IBM Plex Serif', serif;
   font-weight: 300;
   font-size: 0.9rem;
-  color: #555;
+  color: var(--muted);
   margin-top: -0.5rem;
 }
 
@@ -330,56 +406,5 @@ code {
   .license {
     padding-left: 0.5rem;
     padding-right: 0.5rem;
-  }
-}
-
-/* dark mode follows the system setting; links use the accent gold */
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-  }
-
-  .homebod,
-  .genbod {
-    background-color: #1f1f1f;
-    color: #e6e6e6;
-  }
-
-  a, a:link, a:visited {
-    color: #fbb86c;
-  }
-
-  a[href]:hover {
-    color: #fbb86c;
-    text-decoration: underline;
-  }
-
-  .homeslash {
-    color: #e6e6e6;
-  }
-
-  .dateline,
-  figcaption {
-    color: #a6a6a6;
-  }
-
-  code {
-    background-color: #333;
-  }
-
-  .chart path {
-    fill: #fbb86c;
-  }
-
-  .chart line {
-    stroke: #666;
-  }
-
-  .chart text {
-    fill: #e6e6e6;
-  }
-
-  .chart .chart-note {
-    fill: #a6a6a6;
   }
 }
