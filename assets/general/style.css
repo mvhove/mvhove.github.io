@@ -3,8 +3,7 @@
   color-scheme: light;
   --bg: #F5F5F5;
   --fg: #000;
-  --link: #0645ad;
-  --hover-deco: none;
+  --link: #9a4f00;
   --muted: #555;
   --code-bg: #e4e4e4;
   --chart-line: #999;
@@ -17,7 +16,6 @@
     --bg: #1f1f1f;
     --fg: #e6e6e6;
     --link: #fbb86c;
-    --hover-deco: underline;
     --muted: #a6a6a6;
     --code-bg: #333;
     --chart-line: #666;
@@ -30,7 +28,6 @@
   --bg: #1f1f1f;
   --fg: #e6e6e6;
   --link: #fbb86c;
-  --hover-deco: underline;
   --muted: #a6a6a6;
   --code-bg: #333;
   --chart-line: #666;
@@ -44,13 +41,8 @@ a, a:link, a:visited {
 
 @media (hover: hover) {
 	a[href]:hover {
-		color: #fbb86c;
-		text-decoration: var(--hover-deco);
+		text-decoration: underline;
 	}
-}
-
-a[href]:active {
-	color: var(--link);
 }
 
 
