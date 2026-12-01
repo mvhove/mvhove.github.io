@@ -1,6 +1,10 @@
-a, a:link, a:hover, a:visited, a:active {
-	color: blue;
+a, a:link, a:visited {
+	color: #0645ad;
 	text-decoration: none;
+}
+
+a[href]:hover {
+	color: #fbb86c;
 }
 
 
@@ -106,8 +110,8 @@ a, a:link, a:hover, a:visited, a:active {
   margin-top: auto;
   padding: 1rem 0 0.5rem;
   font-family: 'Fira Sans', sans-serif;
-  font-weight: 200;
-  font-size: 0.75rem;
+  font-weight: 300;
+  font-size: 0.875rem;
 }
 
 .homediv {
@@ -136,18 +140,34 @@ a, a:link, a:hover, a:visited, a:active {
 }
 
 .gendiv {
-  margin: 3rem;
+  margin: 1rem 3rem 3rem;
+}
+
+.genbod main {
+  max-width: 44rem;
+  margin: 0 auto;
+}
+
+.genbod h2 {
+  text-align: center;
 }
 
 .pindent {
   line-height: 1.5em;
   font-weight: 300;
-  text-indent: 45px
+  text-indent: 45px;
+  margin: 0;
 }
 
 .pnoindent {
   line-height: 1.5em;
   font-weight: 300;
+}
+
+.pcenter {
+  line-height: 1.5em;
+  font-weight: 300;
+  text-align: center;
 }
 
 .backdiv {
@@ -168,13 +188,9 @@ a, a:link, a:hover, a:visited, a:active {
 }
 
 .article .pindent,
-.article .pnoindent {
+.article .pnoindent,
+.article .pcenter {
   font-weight: 400;
-}
-
-.article main {
-  max-width: 44rem;
-  margin: 0 auto;
 }
 
 .article img {
@@ -187,6 +203,12 @@ code, kbd, samp, pre {
   font-size: 0.9em;
 }
 
+code {
+  background-color: #e4e4e4;
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
+}
+
 .dateline {
   text-align: center;
   font-family: 'Fira Sans', sans-serif;
@@ -194,4 +216,14 @@ code, kbd, samp, pre {
   font-size: 0.9rem;
   color: #555;
   margin-top: -0.5rem;
+}
+
+@media (max-width: 600px) {
+  .gendiv {
+    margin: 1rem 0.5rem 2rem;
+  }
+
+  .pindent {
+    text-indent: 1.5rem;
+  }
 }
