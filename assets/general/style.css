@@ -42,9 +42,15 @@ a, a:link, a:visited {
 	text-decoration: none;
 }
 
-a[href]:hover {
-	color: #fbb86c;
-	text-decoration: var(--hover-deco);
+@media (hover: hover) {
+	a[href]:hover {
+		color: #fbb86c;
+		text-decoration: var(--hover-deco);
+	}
+}
+
+a[href]:active {
+	color: var(--link);
 }
 
 
