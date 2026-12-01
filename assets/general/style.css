@@ -5,117 +5,81 @@ a, a:link, a:hover, a:visited, a:active {
 
 
 @font-face {
-    font-family: 'IBM Plex Sans';
-    src: url('IBMPlexSans-ThinItalic.ttf') format('truetype');
-    font-weight: 100;
-    font-style: italic;
-}
-
-@font-face {
-    font-family: 'IBM Plex Sans';
-    src: url('IBMPlexSans-Thin.ttf') format('truetype');
-    font-weight: 100;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'IBM Plex Sans';
-    src: url('IBMPlexSans-ExtraLightItalic.ttf') format('truetype');
-    font-weight: 200;
-    font-style: italic;
-}
-
-@font-face {
-    font-family: 'IBM Plex Sans';
-    src: url('IBMPlexSans-ExtraLight.ttf') format('truetype');
+    font-family: 'Fira Sans';
+    src: url('FiraSans-ExtraLight.woff2') format('woff2');
     font-weight: 200;
     font-style: normal;
+    font-display: swap;
 }
 
 @font-face {
-    font-family: 'IBM Plex Sans';
-    src: url('IBMPlexSans-LightItalic.ttf') format('truetype');
-    font-weight: 300;
-    font-style: italic;
-}
-
-@font-face {
-    font-family: 'IBM Plex Sans';
-    src: url('IBMPlexSans-Light.ttf') format('truetype');
+    font-family: 'Fira Sans';
+    src: url('FiraSans-Light.woff2') format('woff2');
     font-weight: 300;
     font-style: normal;
+    font-display: swap;
 }
 
 @font-face {
-    font-family: 'IBM Plex Sans';
-    src: url('IBMPlexSans-RegularItalic.ttf') format('truetype');
-    font-weight: 400;
-    font-style: italic;
-}
-
-@font-face {
-    font-family: 'IBM Plex Sans';
-    src: url('IBMPlexSans-Regular.ttf') format('truetype');
+    font-family: 'Fira Sans';
+    src: url('FiraSans-Regular.woff2') format('woff2');
     font-weight: 400;
     font-style: normal;
+    font-display: swap;
 }
 
 @font-face {
-    font-family: 'IBM Plex Sans', sans-serif;
-    src: url('IBMPlexSans-MediumItalic.ttf') format('truetype');
-    font-weight: 500;
-    font-style: italic;
-}
-
-@font-face {
-    font-family: 'IBM Plex Sans', sans-serif;
-    src: url('IBMPlexSans-Medium.ttf') format('truetype');
-    font-weight: 500;
+    font-family: 'IBM Plex Serif';
+    src: url('IBMPlexSerif-Regular.woff2') format('woff2');
+    font-weight: 400;
     font-style: normal;
+    font-display: swap;
 }
 
 @font-face {
-    font-family: 'IBM Plex Sans', sans-serif;
-    src: url('IBMPlexSans-SemiBoldItalic.ttf') format('truetype');
-    font-weight: 600;
+    font-family: 'IBM Plex Serif';
+    src: url('IBMPlexSerif-Italic.woff2') format('woff2');
+    font-weight: 400;
     font-style: italic;
+    font-display: swap;
 }
 
 @font-face {
-    font-family: 'IBM Plex Sans', sans-serif;
-    src: url('IBMPlexSans-SemiBold.ttf') format('truetype');
-    font-weight: 600;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'IBM Plex Sans', sans-serif;
-    src: url('IBMPlexSans-BoldItalic.ttf') format('truetype');
-    font-weight: 700;
-    font-style: italic;
-}
-
-@font-face {
-    font-family: 'IBM Plex Sans', sans-serif;
-    src: url('IBMPlexSans-Bold.ttf') format('truetype');
+    font-family: 'IBM Plex Serif';
+    src: url('IBMPlexSerif-Bold.woff2') format('woff2');
     font-weight: 700;
     font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IBM Plex Mono';
+    src: url('IBMPlexMono-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
 }
 
 .pcontainer {
 	display: flex;
-	position: relative;
+	flex-direction: column;
 	min-height: 100vh;
-	justify-content: space-between;
+	padding: 0 8px;
+	box-sizing: border-box;
 }
 
 .cwrap {
-	padding-bottom = 0.75rem;
+	padding-bottom: 0.75rem;
 }
 
 .homebod {
-  font-family: 'IBM Plex Sans', sans-serif;
-  padding: 20vh 0;
+  font-family: 'Fira Sans', sans-serif;
+  margin: 0;
+  padding: 20vh 8px 0;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
   background-color: #F5F5F5;
 }
 
@@ -139,10 +103,9 @@ a, a:link, a:hover, a:visited, a:active {
 }
 
 .license {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
+  margin-top: auto;
+  padding: 1rem 0 0.5rem;
+  font-family: 'Fira Sans', sans-serif;
   font-weight: 200;
   font-size: 0.75rem;
 }
@@ -167,7 +130,8 @@ a, a:link, a:hover, a:visited, a:active {
 }
 
 .genbod {
-  font-family: 'IBM Plex Sans', sans-serif;
+  font-family: 'Fira Sans', sans-serif;
+  margin: 0;
   background-color: #F5F5F5;
 }
 
@@ -187,6 +151,7 @@ a, a:link, a:hover, a:visited, a:active {
 }
 
 .backdiv {
+  font-family: 'Fira Sans', sans-serif;
   font-weight: 300;
   margin: 1rem;
 }
@@ -195,4 +160,29 @@ a, a:link, a:hover, a:visited, a:active {
   text-align: center;
   justify-content: center;
   display: flex;
+}
+
+/* long-form pages: serif body, sans back link and footer */
+.article {
+  font-family: 'IBM Plex Serif', serif;
+}
+
+.article .pindent,
+.article .pnoindent {
+  font-weight: 400;
+}
+
+.article main {
+  max-width: 44rem;
+  margin: 0 auto;
+}
+
+.article img {
+  max-width: 100%;
+  height: auto;
+}
+
+code, kbd, samp, pre {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 0.9em;
 }
