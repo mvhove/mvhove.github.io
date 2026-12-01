@@ -183,7 +183,7 @@ a[href]:hover {
   line-height: 1.5em;
   font-weight: 400;
   text-indent: 45px;
-  margin: 0;
+  margin: 0 0 1em;
 }
 
 .pnoindent {
