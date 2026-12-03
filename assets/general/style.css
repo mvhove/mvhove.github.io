@@ -441,3 +441,34 @@ code {
 .press-entry blockquote p + p {
   margin-top: 0.75em;
 }
+
+/* markdown-style footnotes */
+.fnref {
+  line-height: 0;
+  font-size: 0.75em;
+}
+
+.fnref a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+.footnotes .fnnum {
+  color: var(--link);
+}
+
+.footnotes {
+  border-top: 1px solid var(--muted);
+  margin-top: 1.5em;
+  padding-top: 0.5em;
+  font-size: 0.9em;
+}
+
+.footnotes p {
+  line-height: 1.5em;
+  margin: 0 0 0.5em;
+}
+
+.fnback {
+  text-decoration: none;
+}
