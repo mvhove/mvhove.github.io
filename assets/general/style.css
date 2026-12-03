@@ -457,11 +457,25 @@ code {
   color: var(--link);
 }
 
+/* sits at the bottom of the page, just above the footer */
 .footnotes {
-  border-top: 1px solid var(--muted);
-  margin-top: 1.5em;
-  padding-top: 0.5em;
+  width: 100%;
+  max-width: 44rem;
+  margin: auto auto 0;
+  padding: 0.5em 3rem 0;
+  box-sizing: border-box;
   font-size: 0.9em;
+}
+
+.footnotes::before {
+  content: "";
+  display: block;
+  border-top: 1px solid var(--muted);
+  margin-bottom: 0.5em;
+}
+
+.footnotes + .license {
+  margin-top: 0;
 }
 
 .footnotes p {
