@@ -455,6 +455,7 @@ code {
 
 .footnotes .fnnum {
   color: var(--link);
+  text-decoration: none;
 }
 
 /* sits at the bottom of the page, just above the footer */
@@ -481,8 +482,4 @@ code {
 .footnotes p {
   line-height: 1.5em;
   margin: 0 0 0.5em;
-}
-
-.fnback {
-  text-decoration: none;
 }
