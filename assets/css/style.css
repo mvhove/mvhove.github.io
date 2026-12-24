@@ -340,6 +340,19 @@ a, a:link, a:visited {
   margin: 0 auto;
 }
 
+/* small portrait floated beside the opening text */
+.article figure.aside {
+  float: right;
+  width: 14rem;
+  margin: 0.4rem 0 1rem 1.75rem;
+  text-align: left;
+}
+
+.article figure.aside figcaption {
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
 figcaption {
   font-family: 'IBM Plex Serif', serif;
   font-weight: 300;
@@ -438,6 +451,14 @@ code {
 
   .pindent {
     text-indent: 1.5rem;
+  }
+
+  .article figure.aside {
+    float: none;
+    width: auto;
+    max-width: 15rem;
+    margin: 1rem auto 1.5rem;
+    text-align: center;
   }
 
   .backdiv,
