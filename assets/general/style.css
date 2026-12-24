@@ -205,6 +205,26 @@ a, a:link, a:visited {
   margin: 5px;
 }
 
+/* both link rows read as one menu: tighter row spacing (~30px baselines) */
+.homenav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 10px 5px 5px;
+}
+
+.homenav .homediv {
+  margin: 0;
+  padding: 0;
+}
+
+.homenav .homelink,
+.homenav .homeslash {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
 .homelink {
   font-size: 1.25rem;
   font-weight: 300;
