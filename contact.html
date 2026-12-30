@@ -29,7 +29,9 @@
 
     <main>
       <div class="gendiv">
-        <p class="pnoindent">The most sure-fire way to reach me quick is <a href="https://signal.me/#eu/7Dkl6QzD1dEuizFQqN6oPZs2gP8CkHwkhwhtwEtWs2ZuVCtc3q5A2bV21PygPtzY">Signal</a>. My email is <a href="mailto:mv@ndr.sn">mv@ndr.sn</a>. If you want our exchange to be encrypted, send from a <a href="https://protonmail.com/">Proton Mail</a> account. Alternatively, use my <a href="/assets/files/maevekey.asc">PGP key</a>,<sup class="fnref" id="fnref1"><a href="#fn1">[1]</a></sup> fingerprint:</p>
+        <p class="pnoindent">The most sure-fire way to reach me quick is <a href="https://signal.me/#eu/7Dkl6QzD1dEuizFQqN6oPZs2gP8CkHwkhwhtwEtWs2ZuVCtc3q5A2bV21PygPtzY">Signal</a>. My email is <a href="mailto:mv@ndr.sn">mv@ndr.sn</a>. If you want our exchange to be encrypted, send from a <a href="https://protonmail.com/">Proton Mail</a> account. Alternatively, use my <a href="/assets/files/maevekey.asc">post-quantum PGP key</a>,<sup class="fnref" id="fnref1"><a href="#fn1">[1]</a></sup> fingerprint:</p>
+        <p class="pcenter"><code class="fingerprint"><span>EC35 888D E646 6F65</span> <span>37E1 24B4 2D5C 5748</span><br><span>68B2 E58B 8D26 6735</span> <span>4652 E483 949D 758D</span></code></p>
+        <p class="pnoindent">If your mail client does not support v6 keys yet, fall back on my <a href="/assets/files/maevekey-legacy.asc">legacy Curve25519 key</a>, fingerprint:</p>
         <p class="pcenter"><code class="fingerprint"><span>C65C F679 B978 3840 AD43</span> <span>547A BDA0 0522 B00A 1B54</span></code></p>
         <p class="pnoindent">I do not give out my phone number to avoid web scraping, so if you’d prefer to call outside Signal please email me.</p>
         <p class="pnoindent" lang="fr">(N’hésitez pas à m’écrire en français, que ce soit par courriel ou sur Signal.)</p>
@@ -58,7 +60,8 @@
 	      </main>
 	  </div>
     <div class="footnotes">
-      <p id="fn1"><a href="#fnref1" class="fnnum">1.</a> <strong>3 December 2026:</strong> The above key is not post-quantum secure (or, perhaps more aptly for the times, post-AI secure). I hope to replace it with an <code>ML-KEM-768 + X25519</code> key or a successor once there is more widespread adoption. In the meantime, I encourage the use of Signal and Signal alone for sensitive communications.</p>
+      <p id="fn1"><a href="#fnref1" class="fnnum">1.</a> <strong>30 December 2026:</strong> Pursuant to the latest NSA advisory, I have updated the above key to a post-quantum hybrid (<code>ML-DSA-65 + Ed25519</code> for signing, <code>ML-KEM-768 + X25519</code> for encryption). The legacy key is not post-quantum secure and remains only for compatibility. I still suggest Signal for particularly sensitive communications.</p>
+      <p><s><strong>3 December 2026:</strong> The above key is not post-quantum secure (or, perhaps more aptly for the times, post-AI secure). I hope to replace it with an <code>ML-KEM-768 + X25519</code> key or a successor once there is more widespread adoption. In the meantime, I encourage the use of Signal and Signal alone for sensitive communications.</s></p>
     </div>
     <footer class="license"><span>© 2021–<span class="year">2026</span> Maeve Buckley Andersen · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span><button type="button" class="theme-toggle" hidden></button></footer>
     </div>

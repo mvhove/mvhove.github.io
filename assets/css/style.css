@@ -434,7 +434,7 @@ code {
   border-radius: 3px;
 }
 
-/* fingerprint breaks only between its two halves */
+/* fingerprint breaks only between its spans */
 .fingerprint span {
   white-space: nowrap;
 }
